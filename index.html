@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Anderson Silva</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <section>
+      <!-- Substituir 'foto.jpg' pela minha foto -->
+      <img src="negoanson.jpg" alt="Foto de Anderson Silva" />
+      <h1>Anderson Silva</h1>
+      <p class="subtitle">Desenvolvedor em formação | Atualmente cursando Análise e Desenvolvimento de Sistemas </p>
+      <p>Já tenho noção básica de HTML e CSS. Sou um desenvolvedor iniciante, estou gostando da área e quero transformar minhas ideias em código. Estou dando meus primeiros passos na criação de sites e aplicações simples. Sempre buscando evoluir como pessoa e como profissional.</p>
+       <div class="personalizacao">
+      <input type="text" id="nomeVisitante" placeholder="Digite seu nome" />
+      <button onclick="exibirMensagem()">Enviar</button>
+      <p id="welcomeMessage"></p>
+      <button onclick="alternarTema()">Alternar Tema</button>
+    </div>
+    </section>
+  </header>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>DSZ Booking App (versão 1.0)</h3>
+        <p>Mini sistema de agendamento para barbearia, utilizando HTML, CSS e JavaScript puro. O formulário coleta nome e tipo de serviço, e gera uma mensagem automatizada para envio via WhatsApp. Projeto responsivo e funcional, ideal para negócios locais que desejam agilizar o atendimento online.</p>
+        <a href=" https://andersonsilva-web.github.io/DSZ_Barbearia/" target="_blank">Ver projeto</a>
+      </div>
+
+      <div class="project">
+        <h3>Tecfuts (Prototico)</h3>
+        <p>TecFuts, uma mini loja online desenvolvida em aula, utilizando HTML e CSS. Nessa mini loja temos camisas tailandesas, replicas perfeitas do futebol nacional, internacional e europeu </p>
+        <a href="https://andersonsilva-web.github.io/Tecfuts-parte4/" target="_blank">Ver projeto</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contatos</h2>
+    <p>Você pode me encontrar nas redes abaixo:</p>
+    <div class="social">
+      <a href="https://github.com/AndersonSilva-web" target="_blank">GitHub</a>
+      <a href="mailto:andersonlima4089@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/anderson-silva-da-rosa-207160198/" target="_blank">Linkedin</a>
+    </div>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 Anderson Silva</p>
+  </footer>
+
+  <script>
+  // Alterna entre tema claro e escuro
+  function alternarTema() {
+    document.body.classList.toggle("dark-mode");
+  }
+
+  // Exibe mensagem personalizada com o nome do visitante
+  function exibirMensagem() {
+    const nome = document.getElementById("nomeVisitante").value.trim();
+    const mensagem = nome
+      ? `Seja bem-vindo(a), ${nome}! 👋`
+      : "Por favor, digite seu nome.";
+    document.getElementById("welcomeMessage").textContent = mensagem;
+  }
+</script>
+
+</body>
+</html>
